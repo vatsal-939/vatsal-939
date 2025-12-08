@@ -9,16 +9,11 @@
 
 ## 🔧 Tools & Technologies  
 - **Programming:** Python, C/C++  
-- **Security Tools:** Kali Linux, Burp Suite, Nmap, Wireshark (edit as you learn more)  
+- **Security Tools:** Kali Linux, Burp Suite, Nmap, Wireshark
 - **Developer Tools:** Git, GitHub, VS Code  
 
 ---
 
-## 📊 GitHub Stats  
-![Vatsal’s GitHub Stats](https://github-readme-stats.vercel.app/api?username=vatsal-939&show_icons=true&theme=transparent)
-
----
-
 ## 🌐 Connect with Me  
-- LinkedIn: *add your link here*  
-- Email: *add your email here*
+- LinkedIn: https://www.linkedin.com/in/vatsal-ranpariya-2507a4269/  
+- Email: vatsal.ranpariya04@gmail.com
