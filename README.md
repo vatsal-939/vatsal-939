@@ -16,4 +16,4 @@
 
 ## 🌐 Connect with Me  
 - LinkedIn: https://www.linkedin.com/in/vatsal-ranpariya-2507a4269/  
-- Email: vatsal.ranpariya04@gmail.com
+- Email: vatsal.ranpariya00@gmail.com
